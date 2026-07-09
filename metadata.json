@@ -1,0 +1,6 @@
+{
+  "name": "E-commerce Profit Calculator",
+  "description": "Universal e-commerce profit, commission & reverse pricing calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
