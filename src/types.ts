@@ -34,6 +34,10 @@ export interface CalculatorState {
   cogs: number;
   shipping: number;
   marketing: number;
+  platformFeePerc: number;
+  platformFeeFixed: number;
+  gatewayFeePerc: number;
+  gatewayFeeFixed: number;
 }
 
 export interface CalculationResult {
@@ -47,3 +51,11 @@ export interface CalculationResult {
   profitMargin: number; // Percentage
   roi: number; // Percentage
 }
+
+export interface SavedScenario {
+  id: string;
+  name: string;
+  state: CalculatorState;
+  results: CalculationResult;
+}
+

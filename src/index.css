@@ -1,2 +1,169 @@
 @import "tailwindcss";
 @plugin "@tailwindcss/typography";
+
+@media print {
+  body, html {
+    background-color: #ffffff !important;
+    background-image: none !important;
+    color: #0f172a !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  
+  /* Reset shadows and dark backgrounds to white/light for printers */
+  * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+  
+  .bg-slate-50 {
+    background-color: #f8fafc !important;
+  }
+  
+  .bg-slate-100\/50 {
+    background-color: rgba(241, 245, 249, 0.5) !important;
+  }
+
+  @page {
+    size: portrait;
+    margin: 1.5cm;
+  }
+}
+
+/* --- Light Mode (Normal) theme overrides --- */
+.theme-light {
+  background-color: #f8fafc !important;
+  color: #1e293b !important;
+}
+
+/* Header, cards, and main container panels */
+.theme-light header,
+.theme-light .bg-slate-900 {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+  color: #1e293b !important;
+}
+
+/* Box shadows for white cards in light mode */
+.theme-light .bg-slate-900.shadow-xl {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05), 0 0 0 1px rgba(0, 0, 0, 0.04) !important;
+}
+
+/* Inner block containers and secondary inputs */
+.theme-light .bg-slate-950,
+.theme-light .bg-slate-950\/40,
+.theme-light .bg-slate-950\/60,
+.theme-light .bg-slate-950\/80,
+.theme-light .bg-slate-900\/50,
+.theme-light .bg-slate-900\/40,
+.theme-light .bg-slate-900\/20,
+.theme-light .bg-slate-900\/10 {
+  background-color: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+  color: #1e293b !important;
+}
+
+/* Inputs, dropdowns, and form fields */
+.theme-light select,
+.theme-light input[type="number"],
+.theme-light input[type="text"] {
+  background-color: #f8fafc !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+.theme-light select:focus,
+.theme-light input:focus {
+  border-color: #10b981 !important; /* emerald-500 */
+  outline: none !important;
+}
+
+/* Select option styling fallback */
+.theme-light select option {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+}
+
+/* Hover background highlights */
+.theme-light .hover\:bg-slate-800:hover,
+.theme-light .hover\:bg-slate-900\/20:hover {
+  background-color: #e2e8f0 !important;
+}
+
+/* Borders */
+.theme-light .border-slate-800,
+.theme-light .border-slate-700,
+.theme-light .border-slate-850,
+.theme-light .border-slate-800\/60,
+.theme-light .border-slate-800\/50,
+.theme-light .border-slate-850\/40 {
+  border-color: #cbd5e1 !important;
+}
+
+/* Specific button overrides */
+.theme-light .bg-slate-800 {
+  background-color: #f1f5f9 !important;
+  color: #1e293b !important;
+}
+.theme-light .bg-slate-800:hover {
+  background-color: #e2e8f0 !important;
+}
+.theme-light .bg-slate-850 {
+  background-color: #e2e8f0 !important;
+  color: #334155 !important;
+}
+
+/* Text overrides for contrast */
+.theme-light .text-slate-100 {
+  color: #0f172a !important;
+}
+.theme-light .text-slate-200 {
+  color: #1e293b !important;
+}
+.theme-light .text-slate-300 {
+  color: #334155 !important;
+}
+.theme-light .text-slate-400 {
+  color: #475569 !important;
+}
+.theme-light .text-slate-500 {
+  color: #64748b !important;
+}
+
+/* Saved chip list backgrounds */
+.theme-light .bg-slate-950.text-slate-300 {
+  background-color: #e2e8f0 !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
+
+/* Background alert/success panels */
+.theme-light .bg-emerald-950\/10 {
+  background-color: rgba(16, 185, 129, 0.08) !important;
+}
+.theme-light .bg-rose-950\/10 {
+  background-color: rgba(244, 63, 94, 0.08) !important;
+}
+.theme-light .bg-indigo-950\/10 {
+  background-color: rgba(99, 102, 241, 0.08) !important;
+}
+.theme-light .bg-amber-950\/10 {
+  background-color: rgba(245, 158, 11, 0.08) !important;
+}
+
+/* Range slider track style */
+.theme-light input[type="range"] {
+  background-color: #cbd5e1 !important;
+}
+
+/* Active mode button background */
+.theme-light .bg-slate-900.text-emerald-400 {
+  background-color: #ffffff !important;
+}
+
+/* SEO article block */
+.theme-light article {
+  background-color: rgba(255, 255, 255, 0.8) !important;
+  border-color: #cbd5e1 !important;
+}
+

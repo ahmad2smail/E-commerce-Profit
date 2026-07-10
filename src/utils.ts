@@ -2,8 +2,8 @@ import { CalculatorState, CalculationResult, Platform, Gateway } from './types';
 import { PLATFORM_FEES, GATEWAY_FEES } from './data';
 
 export function calculateFinancials(state: CalculatorState): CalculationResult {
-  const pFee = PLATFORM_FEES[state.platform];
-  const gFee = GATEWAY_FEES[state.gateway];
+  const pFee = { fixedFee: state.platformFeeFixed, percentageFee: state.platformFeePerc };
+  const gFee = { fixedFee: state.gatewayFeeFixed, percentageFee: state.gatewayFeePerc };
   
   if (state.mode === 'standard') {
     return calculateStandard(state, pFee, gFee);
